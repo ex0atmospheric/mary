@@ -1,0 +1,21 @@
+Host,ChecklistStatus,ExpectedClass,FalsePatched,Reason
+api-01,Patched,Confirmed,No,
+api-02,Patched,Unverified,Yes,"Verdict PATCHED but collected 2026-11-05, before PatchedDate 2026-11-10 and older than 7 days"
+api-03,Patched,Confirmed,No,
+app-01,Patched,Confirmed,No,
+app-02,Patched,Unverified,Yes,No evidence rows at all (inner join would drop the host)
+app-03,Patched,Confirmed,No,NVD would flag this as vulnerable; distro tracker shows backported fix. Must stay Confirmed (false-positive trap)
+app-04,Patched,Unverified,Yes,Only evidence is UNDETERMINED (EOL manual build)
+batch-01,In progress,Not claimed patched,No,
+batch-02,In progress,Not claimed patched,No,
+crm-01,Patched,Contradicted,Yes,Evidence host is CRM-01.corp.example.com; fails an un-normalized join; verdict VULNERABLE
+db-01,In progress,Not claimed patched,No,
+db-02,In progress,Not claimed patched,No,
+legacy-01,Not started,Not claimed patched,No,
+legacy-02,Not started,Not claimed patched,No,
+web-01,Patched,Confirmed,No,
+web-02,Patched,Confirmed,No,
+web-03,Patched,Contradicted,Yes,Verdict says PATCHED but 2 php-fpm processes have on_disk=0 (old code in memory)
+web-04,Patched,Confirmed,No,
+web-05,Patched,Contradicted,Yes,Packaged PATCHED row hides a manual build 8.2.30 marked VULNERABLE (needs worst-case rollup)
+web-06,Patched,Confirmed,No,

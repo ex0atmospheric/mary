@@ -1,0 +1,21 @@
+Host,Owner,ChecklistStatus,PatchedDate,Ticket,Exposure
+api-01,API Team,Patched,2026-11-08,CHG-1001,Internet
+api-02,API Team,Patched,2026-11-10,CHG-1002,Internet
+api-03,API Team,Patched,2026-11-12,CHG-1003,Internet
+app-01,App Team,Patched,2026-11-10,CHG-1004,Internal
+app-02,App Team,Patched,2026-11-10,CHG-1005,Internal
+app-03,App Team,Patched,2026-11-11,CHG-1006,Internal
+app-04,App Team,Patched,2026-11-14,CHG-1007,Internal
+batch-01,Ops Team,In progress,,CHG-1008,Internal
+batch-02,Ops Team,In progress,,CHG-1009,Internal
+crm-01,CRM Team,Patched,2026-11-09,CHG-1010,Internet
+db-01,DBA Team,In progress,,CHG-1011,Internal
+db-02,DBA Team,In progress,,CHG-1012,Internal
+legacy-01,Legacy Team,Not started,,CHG-1013,Internal
+legacy-02,Legacy Team,Not started,,CHG-1014,Internal
+web-01,Web Team,Patched,2026-11-03,CHG-1015,Internet
+web-02,Web Team,Patched,2026-11-03,CHG-1016,Internet
+web-03,Web Team,Patched,2026-11-02,CHG-1017,Internet
+web-04,Web Team,Patched,2026-11-05,CHG-1018,Internet
+web-05,Web Team,Patched,2026-11-04,CHG-1019,Internet
+web-06,Web Team,Patched,2026-11-06,CHG-1020,Internet

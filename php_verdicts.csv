@@ -1,0 +1,39 @@
+host,cve,kind,package_or_path,version,verdict,basis,collected_at
+api-01,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+api-01,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+api-02,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-11-05T02:00:00Z
+api-02,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-11-05T02:00:00Z
+api-03,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+api-03,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+app-01,CVE-2026-109618,package,php8.4-fpm,8.4.27-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+app-01,CVE-2026-109619,package,php8.4-fpm,8.4.27-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+app-03,CVE-2026-109618,package,php8.2-fpm,8.2.31-1+deb12u3,PATCHED,distro tracker: fixed in 8.2.31-1+deb12u3; NVD upstream match is a backport false positive,2026-12-11T02:00:00Z
+app-03,CVE-2026-109619,package,php8.2-fpm,8.2.31-1+deb12u3,PATCHED,distro tracker: fixed in 8.2.31-1+deb12u3; NVD upstream match is a backport false positive,2026-12-11T02:00:00Z
+app-04,CVE-2026-109618,manual build,/opt/php/bin/php,8.1.29,UNDETERMINED,EOL branch; version cannot show a source backport,2026-12-11T02:00:00Z
+app-04,CVE-2026-109619,manual build,/opt/php/bin/php,8.1.29,UNDETERMINED,EOL branch; version cannot show a source backport,2026-12-11T02:00:00Z
+batch-01,CVE-2026-109618,package,php8.4-cli,8.4.27-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+batch-01,CVE-2026-109619,package,php8.4-cli,8.4.27-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+batch-02,CVE-2026-109618,manual build,/opt/php/bin/php,8.1.27,UNDETERMINED,EOL branch; version cannot show a source backport,2026-12-11T02:00:00Z
+batch-02,CVE-2026-109619,manual build,/opt/php/bin/php,8.1.27,UNDETERMINED,EOL branch; version cannot show a source backport,2026-12-11T02:00:00Z
+CRM-01.corp.example.com,CVE-2026-109618,package,php8.2-fpm,8.2.33-1,VULNERABLE,distro tracker: fix is 8.2.35-1,2026-12-11T02:00:00Z
+CRM-01.corp.example.com,CVE-2026-109619,package,php8.2-fpm,8.2.33-1,VULNERABLE,distro tracker: fix is 8.2.35-1,2026-12-11T02:00:00Z
+db-01,CVE-2026-109618,package,php8.3-cli,8.3.30-1,VULNERABLE,distro tracker: fix is 8.3.36-1,2026-12-11T02:00:00Z
+db-01,CVE-2026-109619,package,php8.3-cli,8.3.30-1,VULNERABLE,distro tracker: fix is 8.3.36-1,2026-12-11T02:00:00Z
+db-02,CVE-2026-109618,package,php8.3-cli,8.3.29-1,VULNERABLE,distro tracker: fix is 8.3.36-1,2026-12-11T02:00:00Z
+db-02,CVE-2026-109619,package,php8.3-cli,8.3.29-1,VULNERABLE,distro tracker: fix is 8.3.36-1,2026-12-11T02:00:00Z
+legacy-01,CVE-2026-109618,package,php7.4-fpm,7.4.33-1,VULNERABLE,EOL branch; no official fix,2026-12-11T02:00:00Z
+legacy-01,CVE-2026-109619,package,php7.4-fpm,7.4.33-1,VULNERABLE,EOL branch; no official fix,2026-12-11T02:00:00Z
+web-01,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-01,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-02,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-02,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-03,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-03,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-04,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-04,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-05,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-05,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-05,CVE-2026-109618,manual build,/usr/local/bin/php,8.2.30,VULNERABLE,unpackaged; upstream 8.2.30 < 8.2.35,2026-12-11T02:00:00Z
+web-05,CVE-2026-109619,manual build,/usr/local/bin/php,8.2.30,VULNERABLE,unpackaged; upstream 8.2.30 < 8.2.35,2026-12-11T02:00:00Z
+web-06,CVE-2026-109618,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
+web-06,CVE-2026-109619,package,php8.3-fpm,8.3.36-1,PATCHED,distro tracker: fixed in installed package,2026-12-11T02:00:00Z
